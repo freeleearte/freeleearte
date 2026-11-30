@@ -23,7 +23,7 @@ I believe that good design is not just about visuals, but about how people feel 
 - Portfolio: [Raphael's Portfolio Website](https://portfolio-raphael-lees-projects.vercel.app/ "Raphael's Portfolio Website")
 - LinkedIn: [Raphael's LinkedIn](https://www.linkedin.com/in/chungho-lee/ "Raphael's LinkedIn")
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=freeleearte&show_icons=true)
+<!--![GitHub stats](https://github-readme-stats.vercel.app/api?username=freeleearte&show_icons=true)-->
 
 <!--
 **freeleearte/freeleearte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
